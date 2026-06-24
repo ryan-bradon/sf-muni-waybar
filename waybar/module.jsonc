@@ -1,0 +1,10 @@
+// Drop this into your Waybar UserModules or directly into your bar config.
+// The script path assumes you've placed muni.py somewhere on $PATH or adjust accordingly.
+{
+    "custom/muni": {
+        "exec": "python3 $HOME/.config/waybar/scripts/muni.py",
+        "return-type": "json",
+        "interval": 30,
+        "tooltip": true
+    }
+}
